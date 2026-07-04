@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1062671077392",
+    "project_id": "sushfyn-erp-72db7",
+    "storage_bucket": "sushfyn-erp-72db7.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1062671077392:android:76d9a3020f6edf82aeba95",
+        "android_client_info": {
+          "package_name": "com.example.sushfyn_erp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAJ1fYsJX4R6KjCUHBYfUHjcroMr-f5C74"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
