@@ -8,15 +8,13 @@ class SushFynApp extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return MaterialApp(
+    return MaterialApp.router(
       title: 'SushFyn ERP',
       debugShowCheckedModeBanner: false,
 
       theme: AppTheme.lightTheme,
 
-      initialRoute: '/',
-
-      onGenerateRoute: AppRouter.onGenerateRoute,
+      routerConfig: AppRouter.router,
     );
   }
 }
